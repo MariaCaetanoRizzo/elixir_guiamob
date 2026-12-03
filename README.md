@@ -49,10 +49,17 @@ assets/
     └── imagens dos personagens e integrantes
 
 lib/
-└── main.dart
+├── main.dart
+├── app_shared.dart
+├── pages/
+│   ├── equipe_page.dart
+│   ├── historia_page.dart
+│   ├── pagina_detalhes.dart
+│   ├── personagens_page.dart
+│   └── projeto_page.dart
 ```
 
-*Essa estrutura representa a organização lógica dos arquivos utilizados no projeto.*
+O `main.dart` mantém a página principal e a inicialização do app; as outras páginas ficam em `pages/`. Modelos, carregamento dos JSON, cores e o widget de imagem compartilhado ficam juntos em `app_shared.dart`.
 
 ## Identidade visual
 

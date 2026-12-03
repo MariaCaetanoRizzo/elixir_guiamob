@@ -49,11 +49,11 @@
   },
   {
     "id": 7,
-    "nome": "Pedro Parker",
+    "nome": "João Parker",
     "descricao": "Fotógrafo do jornal responsável pela cobertura do festival de Eucaliptos.",
-    "descricaoDetalhada": "Pedro Parker é o fotógrafo responsável por cobrir o festival de Eucaliptos. Depois de sofrer um acidente e ficar impossibilitado de realizar o trabalho, ele é substituído por Carlos, que recebe a oportunidade de assumir a cobertura durante uma semana.",
+    "descricaoDetalhada": "João Parker é o fotógrafo responsável por cobrir o festival de Eucaliptos. Depois de sofrer um acidente e ficar impossibilitado de realizar o trabalho, ele é substituído por Carlos, que recebe a oportunidade de assumir a cobertura durante uma semana.",
     "principal": false,
-    "imagem": "img/personagens/Pedro.PNG"
+    "imagem": "img/personagens/Joao.PNG"
   },
   {
     "id": 8,
