@@ -106,6 +106,7 @@ class ConteudoPagina {
     required this.paragrafos,
     required this.itens,
     this.figuras = const [],
+    this.videoYoutube,
     this.imagemComplementar,
     this.descricaoComplementar,
   });
@@ -119,6 +120,7 @@ class ConteudoPagina {
   final List<String> itens; // Lista opcional de destaques abaixo do texto.
   final List<FiguraConteudo>
   figuras; // Imagens identificadas por legenda e fonte.
+  final String? videoYoutube;
 
   // Junta os parágrafos com uma linha em branco entre eles.
   String get texto => paragrafos.join('\n\n');
@@ -133,6 +135,7 @@ class ConteudoPagina {
       figuras: (json['figuras'] as List<dynamic>? ?? const [])
           .map((item) => FiguraConteudo.fromJson(item as Map<String, dynamic>))
           .toList(),
+      videoYoutube: json['videoYoutube'] as String?,
       imagemComplementar: json['imagemComplementar'] as String?,
       descricaoComplementar: json['descricaoComplementar'] as String?,
     );

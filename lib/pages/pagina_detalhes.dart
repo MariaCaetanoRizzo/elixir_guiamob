@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app_shared.dart';
+
 /// Monta a estrutura visual compartilhada pelas páginas de conteúdo.
 /// Recebe título, imagem, texto e destaques; a lista de destaques pode estar vazia.
 class PaginaDetalhes extends StatelessWidget {
@@ -11,6 +12,7 @@ class PaginaDetalhes extends StatelessWidget {
   final List<String> itens;
   final List<FiguraConteudo> figuras;
   final bool mostrarImagemPrincipal;
+  final Widget? conteudoInicial;
   final String? imagemComplementar;
   final String? tituloImagemComplementar;
   final String? descricaoComplementar;
@@ -24,6 +26,7 @@ class PaginaDetalhes extends StatelessWidget {
     this.paragrafos,
     this.figuras = const [],
     this.mostrarImagemPrincipal = true,
+    this.conteudoInicial,
     this.imagemComplementar,
     this.tituloImagemComplementar,
     this.descricaoComplementar,
@@ -189,6 +192,10 @@ class PaginaDetalhes extends StatelessWidget {
                             ),
                           ),
                         const SizedBox(height: 18),
+                        if (conteudoInicial != null) ...[
+                          conteudoInicial!,
+                          const SizedBox(height: 18),
+                        ],
                         Container(
                           padding: const EdgeInsets.all(22),
                           decoration: BoxDecoration(
